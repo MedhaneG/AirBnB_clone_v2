@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+*.pyo
+file.json
+*.bak
+.env
