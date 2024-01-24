@@ -63,3 +63,4 @@ class FileStorage:
     def close(self):
         """Call reload() for deserialization."""
         self.reload()
+
