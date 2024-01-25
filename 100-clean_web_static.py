@@ -26,3 +26,4 @@ def do_clean(number=0):
     run("ls -t /data/web_static/releases/ | tail -n +{} | "
         "xargs -I {{}} rm -rf /data/web_static/releases/{{}}".format(
             number + 1))
+
