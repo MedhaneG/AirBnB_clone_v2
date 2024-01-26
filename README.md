@@ -141,3 +141,4 @@ Usage: <class_name>.update(<_id>, <dictionary>)
 (hbnb) User.update("98bea5de-9cb0-4d78-8a9d-c4de03521c30", {'name': 'Fred the Frog', 'age': 9})
 (hbnb)
 ```
+
