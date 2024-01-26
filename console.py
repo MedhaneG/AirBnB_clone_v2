@@ -215,3 +215,5 @@ if __name__ == "__main__":
 # type casting
 
 # count fix
+
+# save after destroy
