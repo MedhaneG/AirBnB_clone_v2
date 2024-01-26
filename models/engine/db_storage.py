@@ -73,3 +73,5 @@ class DBStorage:
         """Close the session."""
         self.__session.close()
 
+
+# close fix
