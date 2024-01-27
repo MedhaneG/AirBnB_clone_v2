@@ -5,3 +5,5 @@
 .filters h4{margin:5px 0 0;font-size:12px;color:#484848;}
 .popover{display:none;position:absolute;background:#fafafa;border:1px solid #ddd;padding:10px;border-radius:4px;}
 .filters .locations:hover .popover,.filters .amenities:hover .popover{display:block;}
+
+.popover{transition:opacity 0.2s;}
