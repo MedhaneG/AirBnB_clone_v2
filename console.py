@@ -219,3 +219,5 @@ if __name__ == "__main__":
 # save after destroy
 
 # syntax fix
+
+# validate class
